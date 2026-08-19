@@ -31,7 +31,7 @@ class Home extends Component {
   }
   renderBanner(){
     const {banner} = this.props;
-    if(banner.length == 0){
+    if(!banner || banner.length == 0){
       return ;
     }
     let str = [];
